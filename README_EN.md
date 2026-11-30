@@ -24,7 +24,7 @@ topics:
 **Verification loop** — every claim needs real test evidence, not memory or impressions.
 **Root-cause fixes** — fix the root cause, not the symptom.
 
-## 15 Curated Skills
+## 16 Curated Skills
 
 ### Decision & Planning
 
@@ -34,6 +34,7 @@ topics:
 | `competitive-product-analysis` | Competitor comparison + pattern extraction + selection |
 | `deep-reading-long-documents` | Long-document deep-reading methodology |
 | `structured-input-collection` | Surveys, profiles, checklist validation |
+| `agent-task-chronicle` | Self-describing task IDs (date+type+line+checksum) + searchable work chronicle |
 
 ### Execution & Debugging
 
